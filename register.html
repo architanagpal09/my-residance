@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Register your accommodation</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>Register your accommodation</h1>
+  
+  <form id="pgForm">
+    <div class="pgName">
+  <label for="pgName">PG Name:</label>
+  <input type="text" id="pgName" name="pgName" required>
+</div>
+    <label for="accomodationType">Type of accommodation:</label>
+    <select id="accomodationType">
+      <option value="Hostel">Hostel</option>
+      <option value="PG">PG</option>
+      <option value="Flat">Flat</option>
+    </select><br><br>
+
+    <label for="Forwho">For Who:</label>
+    <select id="Forwho">
+      <option value="Male">Male</option>
+      <option value="Female">Female</option>
+      <option value="Both">Coed</option>
+    </select><br> 
+  
+    <label for="rent">Rent:</label>
+    <input type="number" id="rent"><br><br>
+
+    <label for="location">Location:</label>
+    <input type="text" id="location"><br><br>
+
+    <button type="submit">Submit</button>
+  </form>
+
+  <script src="register.js"></script>
+</body>
+</html>

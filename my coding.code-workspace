@@ -1,0 +1,15 @@
+{
+	"folders": [
+		{
+			"name": "my coding",
+			"path": "../../my coding"
+		},
+		{
+			"name": "javascript",
+			"path": ".."
+		}
+	],
+	"settings": {
+		"liveServer.settings.multiRootWorkspaceName": "javascript"
+	}
+}
