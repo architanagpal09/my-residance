@@ -1,0 +1,26 @@
+{
+  "name": "my-residance",
+  "version": "1.0.0",
+  "description": "my residence",
+  "main": "data.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node server.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/architanagpal09/my-residance.git"
+  },
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/architanagpal09/my-residance/issues"
+  },
+  "homepage": "https://github.com/architanagpal09/my-residance#readme",
+  "keywords": [],
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^5.1.0",
+    "mongoose": "^8.17.1"
+  }
+}

@@ -1,0 +1,49 @@
+notes mongodb 
+basic commands 
+-> show dbs 
+-> show collections 
+// to make a new database through terminal 
+use newdatabasename 
+exam ( use school ) // here school is database name 
+// now you can add collections to that database
+db.createCollection("collectionnames") 
+||
+db.collectionname.insertOne( { key value pairs })
+for example 
+db.students.insertOne( { name : "raaj" , age : "21" })
+now press enter and you will get acknowledged and inserted id 
+ // you can also drop(delete) databases and collections 
+ CRUD OPERATIONS 
+ -> Create 
+  insertOne(); -> // one document is a document or nested documents 
+
+  insertmany(); -> // many documents is an array of documents 
+
+->  Read 
+  Findone();
+Findmany();
+
+-> Update 
+Updateone();
+Updatemany();
+
+-> delete 
+deleteone();
+deletemany();
+
+// while using find we can use filters (whenever revise see this by chatgpt once)
+// mongodb stores data in BSON binary json format 
+
+-> operators in mongodb 
+
+//relational operators
+> $gt
+< $lt
+= $eq
+<= $lte
+>= $get
+!= $ne 
+example : { age : {$eq : 25 }}
+
+for searching multiple values 
+$in , $nin

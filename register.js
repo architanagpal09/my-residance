@@ -1,4 +1,4 @@
-document.getElementById("pgForm").addEventListener("submit", function (e) {
+document.getElementById("pgForm").addEventListener("submit", async function (e) {
   e.preventDefault();
 
   const newAccommodation = {
@@ -14,9 +14,21 @@ document.getElementById("pgForm").addEventListener("submit", function (e) {
     alert("These sections are mandatory!");
     return;
   }
-  let pgList = JSON.parse(localStorage.getItem("myPG")) || [];
-  pgList.push(newAccommodation);
-  localStorage.setItem("myPG", JSON.stringify(pgList));
+    try {
+    const response = await fetch("http://localhost:3000/register", {
+      method: "POST",
+      headers: {
+        "Content-Type": "application/json",
+      },
+      body: JSON.stringify(newAccommodation),
+    });
+
+    const result = await response.text();
+    alert(result); // will show "✅ Data received at backend"
+    document.getElementById("pgForm").reset();
+  } catch (err) {
+    console.error("Error:", err);
+    alert("❌ Failed to send data to backend");
+  }
   alert("Accommodation registered successfully!");
-  document.getElementById("pgForm").reset();
 });
